@@ -4,7 +4,7 @@ go 1.25.11
 
 require (
 	github.com/spf13/cobra v1.10.2
-	google.golang.org/genai v1.60.0
+	google.golang.org/genai v1.71.0
 )
 
 require (
@@ -19,7 +19,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
 	go.opencensus.io v0.24.0 // indirect
-	golang.org/x/crypto v0.51.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
 	golang.org/x/net v0.55.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/text v0.37.0 // indirect
