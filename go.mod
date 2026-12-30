@@ -4,7 +4,7 @@ go 1.26.12
 
 require (
 	github.com/spf13/cobra v1.10.2
-	google.golang.org/genai v1.71.0
+	google.golang.org/genai v1.85.0
 )
 
 require (
