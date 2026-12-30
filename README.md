@@ -29,7 +29,7 @@ See [docs/architecture.md](docs/architecture.md) for the full data flow.
 brew install qbandev/tap/kaddons
 ```
 
-**Go install** (requires Go 1.25.7+):
+**Go install** (requires Go 1.26.12+):
 
 ```bash
 go install github.com/qbandev/kaddons/cmd/kaddons@latest

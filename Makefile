@@ -50,4 +50,4 @@ gosec:
 	go run github.com/securego/gosec/v2/cmd/gosec@$(GOSEC_VERSION) ./...
 
 check: vet lint test govulncheck build validate
-	@echo "All checks passed (run 'make gosec' separately — requires Go 1.25.x)."
+	@echo "All checks passed (run 'make gosec' separately)."
