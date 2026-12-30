@@ -130,7 +130,7 @@ Run `make check` to execute all CI checks locally before pushing:
 make check    # vet + lint + test + govulncheck + build + validate
 ```
 
-This runs the same checks as CI (except gosec, which requires Go 1.25.x due to an SSA analysis incompatibility with Go 1.26). Tool versions are pinned in the Makefile to match CI.
+This runs the same checks as CI (except gosec, which runs separately). Tool versions are pinned in the Makefile to match CI.
 
 Individual targets:
 
@@ -139,7 +139,7 @@ make vet              # go vet ./...
 make lint             # golangci-lint (pinned to CI version)
 make test             # go test ./... -race
 make govulncheck      # govulncheck (pinned to CI version)
-make gosec            # gosec (requires Go 1.25.x)
+make gosec            # gosec
 make build            # CGO_ENABLED=0 build with version metadata
 make validate         # deterministic stored-data validation (no network)
 make validate-live    # live checks (links + matrix content)

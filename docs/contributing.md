@@ -4,7 +4,7 @@
 
 **Requirements:**
 
-- Go 1.25.7+
+- Go 1.26.12+
 - `kubectl` (for integration testing against a cluster)
 - (Optional) A Gemini API key (only needed for LLM analysis in the main command, not tests)
 
@@ -122,7 +122,7 @@ If the addon is tracked on [endoflife.date](https://endoflife.date):
 | `lint` | `make lint` | Run golangci-lint (pinned to CI version) |
 | `test` | `make test` | Run `go test ./... -race` |
 | `govulncheck` | `make govulncheck` | Run govulncheck (pinned to CI version) |
-| `gosec` | `make gosec` | Run gosec security scan (requires Go 1.25.x) |
+| `gosec` | `make gosec` | Run gosec security scan |
 | `validate` | `make validate` | Run stored-data validation (no network) |
 | `validate-live` | `make validate-live` | Run live URL + matrix validation |
 | `sync` | `make sync` | Extract compatibility matrices and update addon DB |

@@ -34,7 +34,7 @@ The LLM is only used in Phase 3. Phases 1 and 2 are fully deterministic.
 
 ## Language and stack
 
-- **Go** (1.25.11) — single-binary CLI, no CGO
+- **Go** (1.26.12) — single-binary CLI, no CGO
 - **Dependencies**: `spf13/cobra` (CLI), `google.golang.org/genai` (Gemini API)
 - **No config files** — flags and optional `GEMINI_API_KEY` env var only
 - **CI**: GitHub Actions (test, lint, security scan, release via GoReleaser)
@@ -50,7 +50,7 @@ make validate                           # Check all DB URLs + matrix content (no
 go run ./cmd/kaddons-validate --links   # Only URL reachability
 go run ./cmd/kaddons-validate --matrix  # Only matrix content validation
 make sync                           # Extract compatibility matrices and update addon DB
-make gosec                          # Run gosec security scan (requires Go 1.25.x)
+make gosec                          # Run gosec security scan
 ```
 
 ## Code conventions
